@@ -1,4 +1,3 @@
-
 # WhatsApp AI Reply Assistant
 
 An AI-powered WhatsApp reply assistant built with Python, Playwright, and Google's Gemini API. It monitors a selected WhatsApp Web conversation, generates context-aware reply suggestions, and allows the user to review, edit, approve, or reject each response before sending.
