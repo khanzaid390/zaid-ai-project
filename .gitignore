@@ -1,0 +1,7 @@
+.env
+.env.*
+whatsapp_v4_profile/
+__pycache__/
+*.pyc
+.venv/
+venv/
